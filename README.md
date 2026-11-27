@@ -1,1 +1,1 @@
-# Sistema-de-gesti-n-de-datos-de-santa-clause-
+# Sistema-de-gestion-de-datos-de-santa-clause-
